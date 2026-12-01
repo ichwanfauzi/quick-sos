@@ -1,7 +1,7 @@
 // =========================================================
 // 1. KONFIGURASI LINK GOOGLE FORM
 // =========================================================
-const GOOGLE_FORM_URL = "https://forms.gle/GANTI_DENGAN_LINK_GFORM_KAMU";
+const GOOGLE_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSebcNjlmQlXGDF7ol89F-yQjWeCYkoZC-Y4aPdIxQZlxUxoZg/viewform";
 
 // =========================================================
 // 2. KONFIGURASI GAMBAR PREVIEW ACAK
