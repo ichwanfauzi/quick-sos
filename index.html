@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickSOS — Aplikasi Keselamatan Darurat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Glow Background -->
+  <div class="bg-glow glow-1"></div>
+  <div class="bg-glow glow-2"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">
+        <img src="assets/gambar/logo_quicksos.png" alt="Logo QuickSOS" class="brand-icon" />
+        <span class="brand-name">Quick<span>SOS</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#fitur">Fitur</a>
+        <a href="#preview">Preview</a>
+        <a href="demo.html">Coba Prototype</a>
+        <a href="#" class="btn btn-sm btn-primary gform-link" target="_blank" rel="noopener">Isi Form Peminatan</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="badge"><i data-lucide="shield-alert"></i> Your Emergency Assistance</div>
+          <h1>Minta Bantuan Darurat <span>Tanpa Membuka HP</span></h1>
+          <p class="hero-desc">
+            QuickSOS adalah aplikasi keselamatan darurat yang dirancang untuk memberikan respon cepat dalam situasi kritis. Dengan satu tombol, Anda dapat meminta bantuan dengan cepat.
+          </p>
+
+          <div class="hero-actions">
+            <a href="demo.html" class="btn btn-primary btn-lg">
+              Coba Prototype Interaktif →
+            </a>
+            <a href="#" class="btn btn-outline btn-lg gform-link" target="_blank" rel="noopener">
+              Isi Form Validasi
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>3 Detik</strong>
+              <span>Tekan Tombol Volume</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <strong>Pulsa & WA</strong>
+              <span>2 Metode Darurat</span>
+            </div>
+            <div class="highlight-divider"></div>
+            <div class="highlight-item">
+              <strong>Firebase</strong>
+              <span>Sinkronisasi Cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slot Video Hero (Phone Mockup) -->
+        <div class="hero-visual reveal">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+                     <video autoplay loop muted playsinline class="hero-video">
+                <source src="assets/hero/hero-demo.mp4" type="video/mp4" />
+              </video>
+              
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="fitur" class="section features">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">KEUNGGULAN UTAMA</span>
+          <h2>Dirancang untuk Kondisi Kritis &amp; Bebas Salah Pencet</h2>
+          <p>Setiap fitur QuickSOS dibuat agar tetap cepat diakses saat panik, namun aman dan nyaman digunakan sehari-hari.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card featured-card reveal">
+            <div class="feature-icon"><i data-lucide="volume-2"></i></div>
+            <h3>Pemicu Tombol Volume 3 Detik</h3>
+            <p>
+              Langsung menelepon dan mengirim lokasi terkini ke kontak darurat tanpa perlu membuka kunci layar HP. Cukup tahan tombol volume selama 3 detik.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="clock"></i></div>
+            <h3>Jadwal Otomatis Anti Human Error</h3>
+            <p>
+              Atur jam aktif otomatis sesuai rutinitas Anda—misalnya nonaktif pukul 18.00–07.00 saat berada di rumah, sehingga Anda bebas menekan tombol volume tanpa khawatir salah kirim SOS.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="bell-ring"></i></div>
+            <h3>Kontrol Cepat via Notifikasi</h3>
+            <p>
+              Saat sistem QuickSOS menyala, notifikasi aktif akan muncul di bar status (seperti notifikasi VPN) lengkap dengan tombol nonaktifkan instan tanpa perlu membuka aplikasi.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="phone-call"></i></div>
+            <h3>2 Metode: Pulsa &amp; WhatsApp</h3>
+            <p>
+              Berbagi lokasi dan panggilan darurat bisa melalui jaringan seluler (pulsa), WhatsApp, atau keduanya secara fleksibel sesuai kebutuhan dan kondisi sinyal Anda.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="cloud"></i></div>
+            <h3>Sinkronisasi Aman dengan Firebase</h3>
+            <p>
+              Dilengkapi metode Sign In terhubung ke Firebase. Kontak darurat, histori insiden, dan biodata Anda tersimpan aman di cloud dan tidak hilang meski berganti perangkat.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon"><i data-lucide="moon"></i></div>
+            <h3>Dukungan Mode Gelap &amp; Terang</h3>
+            <p>
+              Tersedia pilihan Dark Mode dan Light Mode agar tampilan aplikasi tetap nyaman dilihat di berbagai kondisi pencahayaan.
+            </p>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Preview UI Section (Potongan Screenshot + Fade-out) -->
+    <section id="preview" class="section preview-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <span class="section-tag">TAMPILAN APLIKASI</span>
+            <h2>Intip Antarmuka QuickSOS</h2>
+            <p>Desain bersih dan kontras tinggi agar mudah dioperasikan dalam hitungan detik.</p>
+          </div>
+  
+          <div class="preview-wrapper reveal">
+            <div class="preview-stage">
+              <!-- Gambar akan diisi & diacak otomatis oleh script.js -->
+              <img
+                id="previewImage"
+                src=""
+                alt="Preview Antarmuka Aplikasi QuickSOS"
+                class="preview-image"
+              />
+  
+              <!-- Fallback otomatis jika gambar belum ada / salah nama -->
+              <div id="previewFallback" class="preview-fallback" style="display: none;">
+                <div class="fallback-card">
+                  <div class="fallback-header">QuickSOS</div>
+                  <div class="fallback-row"></div>
+                  <div class="fallback-row short"></div>
+                  <p>Pastikan foto ada di folder <code>assets/gambar/</code> dan namanya sesuai di <code>script.js</code></p>
+                </div>
+              </div>
+  
+              <!-- Efek gradasi memudar di bagian bawah -->
+              <div class="preview-fade"></div>
+  
+              <!-- Tombol mengambang di atas gradasi -->
+              <div class="preview-cta-overlay">
+                <a href="demo.html" class="btn btn-primary btn-lg shadow-glow">
+                  Lihat Selengkapnya &amp; Coba Prototype →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    <!-- CTA Validation Section -->
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-box reveal">
+          <h2>Bantu Kami Menyempurnakan QuickSOS</h2>
+          <p>
+            Sudah mencoba simulasi aplikasinya? Masukan Anda lewat formulir singkat ini sangat berarti untuk pengembangan dan validasi QuickSOS ke depannya.
+          </p>
+          <div class="cta-actions">
+            <a href="demo.html" class="btn btn-outline btn-lg">Coba Prototype Dulu</a>
+            <a href="#" class="btn btn-primary btn-lg gform-link" target="_blank" rel="noopener">
+              Isi Google Form Peminatan ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 QuickSOS Team. Dibuat untuk Validasi Prototype &amp; MVP.</p>
+      <div class="footer-links">
+        <a href="demo.html">Prototype Figma</a>
+        <a href="#" class="gform-link" target="_blank" rel="noopener">Form Peminatan</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="script.js"></script>
+</body>
+</html>
